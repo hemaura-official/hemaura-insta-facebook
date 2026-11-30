@@ -23,4 +23,5 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           GROQ_KEY: ${{ secrets.GROQ_KEY }}
           VIDEO_URLS: ${{ secrets.VIDEO_URLS }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: python insta-fb-post.py
